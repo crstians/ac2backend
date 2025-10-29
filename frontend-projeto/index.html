@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Projetos</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <style>
+        body { padding: 2rem; }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>Projetos</h1>
+
+        <article>
+            <header><strong>Adicionar Novo Projeto</strong></header>
+            <form id="form-projeto">
+                <label for="descricao">Descrição</label>
+                <input type="text" id="descricao" name="descricao" placeholder="Descrição do projeto" required>
+
+                <div class="grid">
+                    <label for="dataInicio">
+                        Data de Início
+                        <input type="date" id="dataInicio" name="dataInicio" required>
+                    </label>
+                    <label for="dataFim">
+                        Data de Fim
+                        <input type="date" id="dataFim" name="dataFim" required>
+                    </label>
+                </div>
+
+                <button type="submit">Salvar Projeto</button>
+            </form>
+        </article>
+
+        <h2>Projetos Cadastrados</h2>
+        <figure>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">ID</th>
+                        <th scope="col">Descrição</th>
+                        <th scope="col">Início</th>
+                        <th scope="col">Fim</th>
+                        <th scope="col">Funcionários</th>
+                    </tr>
+                </thead>
+                <tbody id="tabela-projetos">
+                    </tbody>
+            </table>
+        </figure>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

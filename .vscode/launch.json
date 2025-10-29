@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ProjetocontroleApplication<projetocontrole>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "br.com.projetocontrole.ProjetocontroleApplication",
+            "projectName": "projetocontrole",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
